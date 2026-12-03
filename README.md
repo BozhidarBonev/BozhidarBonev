@@ -16,6 +16,7 @@ Contact me for private audits, consulting or collaboration on:
 
 | Platform | Protocol | Date | Critical | High | Medium | Low | Place | Report |
 |:--:|:--:|:--:|:--:|:--:|:--:|:--:|:--:|:--:|
+| Cantina| [v4lend](https://cantina.xyz/code/e275368c-547d-4d91-a418-053ad31082a8/overview) | November '26 | 0 | 0 | 5 | 2| N/A | N/A |
 | HackenProof| [RAIN-USDR](https://hackenproof.com/audit-programs/rain-usdr-smart-contract-audit-contest-sept-2026) | October '26 | 0 | 2 | 1 | 0| N/A | N/A |
 | HackenProof| [Zendex SC](https://hackenproof.com/audit-programs/zendex-sc-dualdefense-audit) | September '26 | 1 | 0 | 0 | 0 | N/A | N/A |
 | HackenProof| [DatamineNetwork](https://hackenproof.com/audit-programs/datamine-network-sc-dualdefense-audit) | August '26 | 1 | 0 | 0 | 0 | N/A | N/A |
