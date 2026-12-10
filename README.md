@@ -39,3 +39,4 @@ Contact me for private audits, consulting or collaboration on:
      - SOAS IV — Traffic On The Path To The Financial Forest - [Article #5](https://medium.com/coinsbench/soas-iv-traffic-on-the-path-to-the-financial-forest-7bbcbe1747b8)
      - SOAS V — 100 000 Chickens vs 1 T-Rex - [Article #6](https://medium.com/coinsbench/soas-v-100-000-chickens-vs-1-t-rex-8a98ee588ef9)
      - SOAS VI — The money-changers who can neither be expelled from temple nor rewarded: Part I - [Article #7](https://medium.com/coinsbench/soas-v1-the-money-changers-who-can-neither-be-expelled-from-temple-nor-rewarded-part-1-a23c8d3cc125)
+     - SOAS VI — The money-changers who can neither be expelled from temple nor rewarded: Part II - [Article #8](https://medium.com/coinsbench/soas-vi-the-money-changers-who-can-neither-be-expelled-from-temple-nor-rewarded-part-ii-552fa7b761f8)
